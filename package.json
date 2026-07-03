@@ -1,0 +1,41 @@
+{
+  "name": "qrscanner-component",
+  "version": "2.2.0",
+  "description": "Zion平台二维码扫描组件 - 支持实时摄像头扫描和高精度识别",
+  "demolink": "https://hdbmstudio.feishu.cn/wiki/TbvpwHH9XijBrsk65fVcAFgPnWa?from=from_copylink",
+  "homepage": "https://hdbmstudio.feishu.cn/wiki/TbvpwHH9XijBrsk65fVcAFgPnWa?from=from_copylink",
+  "category": "display",
+  "platforms": [
+    "WEB"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "watch:build": "vite build --watch"
+  },
+  "dependencies": {
+    "@zxing/library": "^0.21.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zvm-code-context": "^0.6.8"
+  },
+  "devDependencies": {
+    "@originjs/vite-plugin-federation": "^1.3.6",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.8.1",
+    "@typescript-eslint/parser": "^8.8.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "eslint": "^8.57.1",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.12",
+    "rollup-plugin-external-globals": "^0.13.0",
+    "sass": "^1.90.0",
+    "typescript": "5.9.2",
+    "vite": "^5.4.8"
+  },
+  "gitHead": "582f7e79a8b24cf944f80a73f034525cf25fc06a"
+}
